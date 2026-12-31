@@ -1,10 +1,10 @@
 # Day Before the Fire
 
-**Location mattered more than the building.** Lidar flown before {{fires}} wildfires, matched to what happened to {{homes}} homes.
+**How location affected home loss in {{fires}} wildfires: a lidar study.** Laser scans taken before each fire, matched to what happened to {{homes}} homes.
 
 The site in `docs/` is a 3D view of three real neighborhoods, before and after, plus the findings. It uses plain WebGL2 and no libraries.
 
-By [Joe Unhammer](https://junhammer.com), creator of [LandMain](https://landmain.io).
+By [Joe Unhammer](https://junhammer.com), creator of [LandmAIn](https://landmain.io).
 
 ## What it found
 
