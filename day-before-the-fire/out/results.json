@@ -1,0 +1,775 @@
+{
+ "sampled": 20168,
+ "found_by_outcome": {
+  "survived": 0.758,
+  "lost": 0.666
+ },
+ "homes": 14968,
+ "fires": 20,
+ "lost": 6633,
+ "models": {
+  "All lidar + year built, trees": {
+   "random": 0.769,
+   "random_within": 0.663,
+   "block_within": 0.629,
+   "fire": 0.61,
+   "ci": [
+    0.578,
+    0.643
+   ],
+   "by": {
+    "Airport": 0.549,
+    "BEU Lightning Cmplx": 0.742,
+    "Borel": 0.615,
+    "CZU Lightning Cmplx": 0.529,
+    "Caldor": 0.65,
+    "Camp": 0.609,
+    "Eaton": 0.575,
+    "Fawn": 0.769,
+    "Glass": 0.574,
+    "Kincade": 0.627,
+    "LNU Lightning Cmplx": 0.547,
+    "Marshall": 0.55,
+    "Mountain": 0.646,
+    "North Complex": 0.586,
+    "Oak": 0.686,
+    "Palisades": 0.655,
+    "Park": 0.518,
+    "River": 0.562,
+    "SCU Lightning Cmplx": 0.644,
+    "Zogg": 0.566
+   }
+  },
+  "All lidar + year built, logistic": {
+   "random": 0.693,
+   "random_within": 0.631,
+   "block_within": 0.628,
+   "fire": 0.618,
+   "ci": [
+    0.587,
+    0.648
+   ],
+   "by": {
+    "Airport": 0.595,
+    "BEU Lightning Cmplx": 0.735,
+    "Borel": 0.629,
+    "CZU Lightning Cmplx": 0.526,
+    "Caldor": 0.664,
+    "Camp": 0.666,
+    "Eaton": 0.631,
+    "Fawn": 0.72,
+    "Glass": 0.581,
+    "Kincade": 0.638,
+    "LNU Lightning Cmplx": 0.537,
+    "Marshall": 0.562,
+    "Mountain": 0.662,
+    "North Complex": 0.606,
+    "Oak": 0.66,
+    "Palisades": 0.663,
+    "Park": 0.549,
+    "River": 0.529,
+    "SCU Lightning Cmplx": 0.605,
+    "Zogg": 0.612
+   }
+  },
+  "Lidar only, trees": {
+   "random": 0.753,
+   "random_within": 0.653,
+   "block_within": 0.629,
+   "fire": 0.608,
+   "ci": [
+    0.575,
+    0.646
+   ],
+   "by": {
+    "Airport": 0.564,
+    "BEU Lightning Cmplx": 0.735,
+    "Borel": 0.615,
+    "CZU Lightning Cmplx": 0.497,
+    "Caldor": 0.714,
+    "Camp": 0.558,
+    "Eaton": 0.552,
+    "Fawn": 0.768,
+    "Glass": 0.556,
+    "Kincade": 0.644,
+    "LNU Lightning Cmplx": 0.543,
+    "Marshall": 0.534,
+    "Mountain": 0.639,
+    "North Complex": 0.602,
+    "Oak": 0.675,
+    "Palisades": 0.644,
+    "Park": 0.541,
+    "River": 0.557,
+    "SCU Lightning Cmplx": 0.644,
+    "Zogg": 0.584
+   }
+  },
+  "Spacing only": {
+   "random": 0.648,
+   "random_within": 0.541,
+   "block_within": 0.518,
+   "fire": 0.507,
+   "ci": [
+    0.481,
+    0.536
+   ],
+   "by": {
+    "Airport": 0.466,
+    "BEU Lightning Cmplx": 0.483,
+    "Borel": 0.586,
+    "CZU Lightning Cmplx": 0.491,
+    "Caldor": 0.479,
+    "Camp": 0.483,
+    "Eaton": 0.502,
+    "Fawn": 0.528,
+    "Glass": 0.394,
+    "Kincade": 0.495,
+    "LNU Lightning Cmplx": 0.477,
+    "Marshall": 0.571,
+    "Mountain": 0.588,
+    "North Complex": 0.489,
+    "Oak": 0.524,
+    "Palisades": 0.608,
+    "Park": 0.464,
+    "River": 0.485,
+    "SCU Lightning Cmplx": 0.588,
+    "Zogg": 0.443
+   }
+  },
+  "Yard only": {
+   "random": 0.638,
+   "random_within": 0.588,
+   "block_within": 0.573,
+   "fire": 0.559,
+   "ci": [
+    0.528,
+    0.586
+   ],
+   "by": {
+    "Airport": 0.605,
+    "BEU Lightning Cmplx": 0.574,
+    "Borel": 0.554,
+    "CZU Lightning Cmplx": 0.511,
+    "Caldor": 0.646,
+    "Camp": 0.506,
+    "Eaton": 0.477,
+    "Fawn": 0.668,
+    "Glass": 0.561,
+    "Kincade": 0.625,
+    "LNU Lightning Cmplx": 0.558,
+    "Marshall": 0.618,
+    "Mountain": 0.437,
+    "North Complex": 0.534,
+    "Oak": 0.582,
+    "Palisades": 0.533,
+    "Park": 0.525,
+    "River": 0.508,
+    "SCU Lightning Cmplx": 0.578,
+    "Zogg": 0.588
+   }
+  },
+  "House only": {
+   "random": 0.664,
+   "random_within": 0.567,
+   "block_within": 0.55,
+   "fire": 0.549,
+   "ci": [
+    0.513,
+    0.583
+   ],
+   "by": {
+    "Airport": 0.33,
+    "BEU Lightning Cmplx": 0.598,
+    "Borel": 0.603,
+    "CZU Lightning Cmplx": 0.503,
+    "Caldor": 0.5,
+    "Camp": 0.603,
+    "Eaton": 0.565,
+    "Fawn": 0.651,
+    "Glass": 0.492,
+    "Kincade": 0.518,
+    "LNU Lightning Cmplx": 0.528,
+    "Marshall": 0.63,
+    "Mountain": 0.605,
+    "North Complex": 0.543,
+    "Oak": 0.56,
+    "Palisades": 0.632,
+    "Park": 0.587,
+    "River": 0.532,
+    "SCU Lightning Cmplx": 0.465,
+    "Zogg": 0.536
+   }
+  },
+  "Terrain only": {
+   "random": 0.616,
+   "random_within": 0.554,
+   "block_within": 0.525,
+   "fire": 0.523,
+   "ci": [
+    0.496,
+    0.551
+   ],
+   "by": {
+    "Airport": 0.474,
+    "BEU Lightning Cmplx": 0.448,
+    "Borel": 0.454,
+    "CZU Lightning Cmplx": 0.537,
+    "Caldor": 0.664,
+    "Camp": 0.475,
+    "Eaton": 0.459,
+    "Fawn": 0.537,
+    "Glass": 0.533,
+    "Kincade": 0.591,
+    "LNU Lightning Cmplx": 0.5,
+    "Marshall": 0.516,
+    "Mountain": 0.501,
+    "North Complex": 0.513,
+    "Oak": 0.534,
+    "Palisades": 0.531,
+    "Park": 0.539,
+    "River": 0.47,
+    "SCU Lightning Cmplx": 0.602,
+    "Zogg": 0.571
+   }
+  },
+  "Nearest gap alone": {
+   "random": 0.573,
+   "random_within": 0.464,
+   "block_within": 0.456,
+   "fire": 0.469,
+   "ci": [
+    0.438,
+    0.503
+   ],
+   "by": {
+    "Airport": 0.532,
+    "BEU Lightning Cmplx": 0.387,
+    "Borel": 0.475,
+    "CZU Lightning Cmplx": 0.425,
+    "Caldor": 0.449,
+    "Camp": 0.63,
+    "Eaton": 0.484,
+    "Fawn": 0.426,
+    "Glass": 0.423,
+    "Kincade": 0.443,
+    "LNU Lightning Cmplx": 0.454,
+    "Marshall": 0.489,
+    "Mountain": 0.516,
+    "North Complex": 0.432,
+    "Oak": 0.469,
+    "Palisades": 0.642,
+    "Park": 0.436,
+    "River": 0.345,
+    "SCU Lightning Cmplx": 0.429,
+    "Zogg": 0.501
+   }
+  },
+  "Coordinates only": {
+   "random": 0.867,
+   "random_within": 0.703,
+   "block_within": 0.639,
+   "fire": 0.488,
+   "ci": [
+    0.445,
+    0.528
+   ],
+   "by": {
+    "Airport": 0.5,
+    "BEU Lightning Cmplx": 0.466,
+    "Borel": 0.532,
+    "CZU Lightning Cmplx": 0.455,
+    "Caldor": 0.182,
+    "Camp": 0.517,
+    "Eaton": 0.5,
+    "Fawn": 0.5,
+    "Glass": 0.666,
+    "Kincade": 0.413,
+    "LNU Lightning Cmplx": 0.475,
+    "Marshall": 0.5,
+    "Mountain": 0.5,
+    "North Complex": 0.48,
+    "Oak": 0.5,
+    "Palisades": 0.5,
+    "Park": 0.558,
+    "River": 0.5,
+    "SCU Lightning Cmplx": 0.412,
+    "Zogg": 0.601
+   }
+  },
+  "All + coordinates": {
+   "random": 0.867
+  }
+ },
+ "neighbour_rule": {
+  "within": 0.836,
+  "pooled": 0.911,
+  "coverage": 0.881
+ },
+ "leak_checks": {
+  "year missing": 0.5,
+  "survey density": 0.465,
+  "match distance": 0.502
+ },
+ "shapley": {
+  "total": 0.468,
+  "parts": {
+   "Which fire": {
+    "v": 0.048,
+    "ci": [
+     0.034,
+     0.063
+    ],
+    "alone": 0.1,
+    "last": 0.007
+   },
+   "The house": {
+    "v": 0.014,
+    "ci": [
+     0.007,
+     0.021
+    ],
+    "alone": 0.032,
+    "last": 0.002
+   },
+   "The yard": {
+    "v": 0.015,
+    "ci": [
+     0.008,
+     0.02
+    ],
+    "alone": 0.029,
+    "last": 0.002
+   },
+   "Spacing & terrain": {
+    "v": 0.027,
+    "ci": [
+     0.013,
+     0.041
+    ],
+    "alone": 0.064,
+    "last": 0.005
+   },
+   "Neighbors' fate": {
+    "v": 0.364,
+    "ci": [
+     0.335,
+     0.396
+    ],
+    "alone": 0.447,
+    "last": 0.298
+   }
+  }
+ },
+ "effects": {
+  "10 points more tree cover within 33 ft": {
+   "pp": 2.9,
+   "ci": [
+    1.9,
+    3.9
+   ],
+   "n": 11031,
+   "blocks": 468,
+   "fires": 20
+  },
+  "10 points more shrub cover within 33 ft": {
+   "pp": 4.1,
+   "ci": [
+    1.5,
+    6.7
+   ],
+   "n": 11031,
+   "blocks": 468,
+   "fires": 20
+  },
+  "10 ft more space to the nearest building": {
+   "pp": -0.8,
+   "ci": [
+    -1.3,
+    -0.4
+   ],
+   "n": 11031,
+   "blocks": 468,
+   "fires": 20
+  },
+  "Twice the roof area": {
+   "pp": -0.8,
+   "ci": [
+    -2.9,
+    1.3
+   ],
+   "n": 11031,
+   "blocks": 468,
+   "fires": 20
+  },
+  "5 degrees steeper": {
+   "pp": 1.1,
+   "ci": [
+    -0.6,
+    2.9
+   ],
+   "n": 11031,
+   "blocks": 468,
+   "fires": 20
+  }
+ },
+ "effects_yb": {
+  "Built 2008 or later": {
+   "pp": -11.3,
+   "ci": [
+    -18.1,
+    -5.5
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  },
+  "10 points more tree cover within 33 ft": {
+   "pp": 2.4,
+   "ci": [
+    1.3,
+    3.5
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  },
+  "10 points more shrub cover within 33 ft": {
+   "pp": 2.3,
+   "ci": [
+    -0.4,
+    4.8
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  },
+  "10 ft more space to the nearest building": {
+   "pp": -1.1,
+   "ci": [
+    -1.6,
+    -0.6
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  },
+  "Twice the roof area": {
+   "pp": 1.4,
+   "ci": [
+    -0.6,
+    3.3
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  },
+  "5 degrees steeper": {
+   "pp": 0.7,
+   "ci": [
+    -0.7,
+    2.6
+   ],
+   "n": 8418,
+   "blocks": 321,
+   "fires": 15
+  }
+ },
+ "calib": [
+  {
+   "p": 0.117,
+   "o": 0.317,
+   "n": 1497
+  },
+  {
+   "p": 0.196,
+   "o": 0.367,
+   "n": 1497
+  },
+  {
+   "p": 0.246,
+   "o": 0.387,
+   "n": 1497
+  },
+  {
+   "p": 0.293,
+   "o": 0.409,
+   "n": 1496
+  },
+  {
+   "p": 0.34,
+   "o": 0.47,
+   "n": 1497
+  },
+  {
+   "p": 0.388,
+   "o": 0.453,
+   "n": 1497
+  },
+  {
+   "p": 0.447,
+   "o": 0.479,
+   "n": 1496
+  },
+  {
+   "p": 0.522,
+   "o": 0.492,
+   "n": 1497
+  },
+  {
+   "p": 0.634,
+   "o": 0.546,
+   "n": 1497
+  },
+  {
+   "p": 0.809,
+   "o": 0.512,
+   "n": 1497
+  }
+ ],
+ "brier": {
+  "model": 0.265,
+  "average": 0.247
+ },
+ "table": [
+  {
+   "fire": "Airport",
+   "n": 116,
+   "lost": 0.543,
+   "auc": 0.549,
+   "lo": 0.438,
+   "hi": 0.672,
+   "start": "2024-09-09",
+   "survey": "USGS_LPC_CA_SoCal_Wildfires_B1_2018_LAS_2019",
+   "lat": 33.65,
+   "lon": -117.42
+  },
+  {
+   "fire": "BEU Lightning Cmplx",
+   "n": 328,
+   "lost": 0.134,
+   "auc": 0.742,
+   "lo": 0.66,
+   "hi": 0.831,
+   "start": "2020-08-16",
+   "survey": "CA_FEMA_Z4_B1_2018",
+   "lat": 36.55,
+   "lon": -121.64
+  },
+  {
+   "fire": "Borel",
+   "n": 183,
+   "lost": 0.415,
+   "auc": 0.615,
+   "lo": 0.529,
+   "hi": 0.686,
+   "start": "2024-07-24",
+   "survey": "CA_SierraNevada_10_2022",
+   "lat": 35.49,
+   "lon": -118.52
+  },
+  {
+   "fire": "CZU Lightning Cmplx",
+   "n": 573,
+   "lost": 0.243,
+   "auc": 0.529,
+   "lo": 0.457,
+   "hi": 0.596,
+   "start": "2020-08-16",
+   "survey": "CA_SantaCruzCounty_2020",
+   "lat": 37.11,
+   "lon": -122.15
+  },
+  {
+   "fire": "Caldor",
+   "n": 536,
+   "lost": 0.394,
+   "auc": 0.65,
+   "lo": 0.573,
+   "hi": 0.73,
+   "start": "2021-08-14",
+   "survey": "CA_UpperSouthAmerican_Eldorado_2019",
+   "lat": 38.67,
+   "lon": -120.52
+  },
+  {
+   "fire": "Camp",
+   "n": 1064,
+   "lost": 0.834,
+   "auc": 0.609,
+   "lo": 0.531,
+   "hi": 0.694,
+   "start": "2018-11-08",
+   "survey": "USGS_LPC_CA_NoCAL_Wildfires_B4_2018",
+   "lat": 39.78,
+   "lon": -121.58
+  },
+  {
+   "fire": "Eaton",
+   "n": 2806,
+   "lost": 0.458,
+   "auc": 0.575,
+   "lo": 0.485,
+   "hi": 0.657,
+   "start": "2025-01-07",
+   "survey": "CA_LosAngeles_1_B23",
+   "lat": 34.19,
+   "lon": -118.15
+  },
+  {
+   "fire": "Fawn",
+   "n": 319,
+   "lost": 0.207,
+   "auc": 0.769,
+   "lo": 0.689,
+   "hi": 0.838,
+   "start": "2021-09-22",
+   "survey": "CA_CarrHirzDeltaFires_2_2019",
+   "lat": 40.69,
+   "lon": -122.31
+  },
+  {
+   "fire": "Glass",
+   "n": 596,
+   "lost": 0.205,
+   "auc": 0.574,
+   "lo": 0.483,
+   "hi": 0.659,
+   "start": "2020-09-27",
+   "survey": "USGS_LPC_CA_Sonoma_A4_2013_LAS_2017",
+   "lat": 38.53,
+   "lon": -122.5
+  },
+  {
+   "fire": "Kincade",
+   "n": 365,
+   "lost": 0.184,
+   "auc": 0.627,
+   "lo": 0.542,
+   "hi": 0.705,
+   "start": "2019-10-23",
+   "survey": "USGS_LPC_CA_Sonoma_A2_2013_LAS_2017",
+   "lat": 38.62,
+   "lon": -122.78
+  },
+  {
+   "fire": "LNU Lightning Cmplx",
+   "n": 533,
+   "lost": 0.266,
+   "auc": 0.547,
+   "lo": 0.467,
+   "hi": 0.625,
+   "start": "2020-08-16",
+   "survey": "USGS_LPC_CA_Sonoma_A3_2013_LAS_2017",
+   "lat": 38.51,
+   "lon": -122.19
+  },
+  {
+   "fire": "Marshall",
+   "n": 1911,
+   "lost": 0.439,
+   "auc": 0.55,
+   "lo": 0.423,
+   "hi": 0.664,
+   "start": "2021-12-30",
+   "survey": "CO_DRCOG_1_2020",
+   "lat": 39.96,
+   "lon": -105.16
+  },
+  {
+   "fire": "Mountain",
+   "n": 869,
+   "lost": 0.122,
+   "auc": 0.646,
+   "lo": 0.557,
+   "hi": 0.719,
+   "start": "2024-11-06",
+   "survey": "USGS_LPC_CA_SoCal_Wildfires_B3_2018_LAS_2019",
+   "lat": 34.25,
+   "lon": -119.05
+  },
+  {
+   "fire": "North Complex",
+   "n": 293,
+   "lost": 0.775,
+   "auc": 0.586,
+   "lo": 0.481,
+   "hi": 0.726,
+   "start": "2020-09-09",
+   "survey": "USGS_LPC_CA_NoCAL_Wildfires_PlumasNF_B2_2018",
+   "lat": 39.64,
+   "lon": -121.4
+  },
+  {
+   "fire": "Oak",
+   "n": 322,
+   "lost": 0.258,
+   "auc": 0.686,
+   "lo": 0.613,
+   "hi": 0.751,
+   "start": "2022-07-22",
+   "survey": "CA_SierraNevada_11_B22",
+   "lat": 37.51,
+   "lon": -119.89
+  },
+  {
+   "fire": "Palisades",
+   "n": 3292,
+   "lost": 0.614,
+   "auc": 0.655,
+   "lo": 0.59,
+   "hi": 0.711,
+   "start": "2025-01-07",
+   "survey": "CA_LosAngeles_1_B23",
+   "lat": 34.05,
+   "lon": -118.54
+  },
+  {
+   "fire": "Park",
+   "n": 278,
+   "lost": 0.284,
+   "auc": 0.518,
+   "lo": 0.405,
+   "hi": 0.623,
+   "start": "2024-07-24",
+   "survey": "CA_CarrHirzDeltaFires_2_2019",
+   "lat": 39.92,
+   "lon": -121.73
+  },
+  {
+   "fire": "River",
+   "n": 210,
+   "lost": 0.371,
+   "auc": 0.562,
+   "lo": 0.471,
+   "hi": 0.662,
+   "start": "2021-08-04",
+   "survey": "USGS_LPC_CA_NoCAL_Wildfires_B1_2018",
+   "lat": 39.12,
+   "lon": -120.97
+  },
+  {
+   "fire": "SCU Lightning Cmplx",
+   "n": 192,
+   "lost": 0.203,
+   "auc": 0.644,
+   "lo": 0.545,
+   "hi": 0.749,
+   "start": "2020-08-18",
+   "survey": "CA_SantaClaraCounty_2020",
+   "lat": 37.38,
+   "lon": -121.51
+  },
+  {
+   "fire": "Zogg",
+   "n": 182,
+   "lost": 0.324,
+   "auc": 0.566,
+   "lo": 0.478,
+   "hi": 0.656,
+   "start": "2020-09-27",
+   "survey": "CA_CarrHirzDeltaFires_1_2019",
+   "lat": 40.49,
+   "lon": -122.6
+  }
+ ]
+}
