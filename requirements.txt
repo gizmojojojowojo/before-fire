@@ -1,0 +1,14 @@
+requests
+numpy
+pandas
+pyarrow
+fsspec
+aiohttp
+shapely
+geopandas
+pyproj
+scipy
+scikit-learn
+laspy
+lazrs
+pdfplumber
